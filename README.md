@@ -15,5 +15,5 @@ I help entrepreneurs, creators, and online projects save time and capture more l
 ---
 
 #### 📩 Let's discuss your project:
-👉 **Telegram:** [@imnovo](https://t.me)
+👉 **Telegram:** [@imnovo](https://t.me/imnovo)
 
